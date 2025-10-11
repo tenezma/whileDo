@@ -13,14 +13,16 @@ public class Main {
         //2 задание
         int distance = 42195;
         int checkPoint = 500;
+        int a=0;
         do {
-            System.out.println("«Держитесь! Осталось " + (distance - checkPoint) + " метров»");
+           a++;
+            System.out.println(a+"«Держитесь! Осталось " + (distance - checkPoint) + " метров»");
             distance = distance - checkPoint;
         } while (distance > checkPoint);
 
         for (int i = 42195; i >= 0; i = i - 500) {
-            System.out.println("«Держитесь! Осталось " + i + " метров»");
         }
+
         //3 задание
         int money = 1500;
         int day = 1;
