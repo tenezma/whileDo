@@ -13,16 +13,17 @@ public class Main {
         //2 задание
         int distance = 42195;
         int checkPoint = 500;
-        int a=0;
+        int a = 0;
         do {
-           a++;
-            System.out.println(a+"«Держитесь! Осталось " + (distance - checkPoint) + " метров»");
+            a++;
+            System.out.println(a + "«Держитесь! Осталось " + (distance - checkPoint) + " метров»");
             distance = distance - checkPoint;
         } while (distance > checkPoint);
 
         for (int i = 42195; i >= 0; i = i - 500) {
-        }
 
+            System.out.println("«Держитесь! Осталось " + i + " метров»");
+        }
         //3 задание
         int money = 1500;
         int day = 1;
@@ -67,9 +68,9 @@ public class Main {
             minute++;
             if (minute % 10 == 0) {
                 overhets++;
-                charge=charge-2;
+                charge = charge - 2;
                 if (overhets == 3) {
-                    System.out.println("Заряд прекращен. Текущий заряд "+charge+" %");
+                    System.out.println("Заряд прекращен. Текущий заряд " + charge + " %");
                     break;
                 }
                 System.out.println("перегрев батареи");
@@ -79,6 +80,6 @@ public class Main {
             if (charge == 3) {
             }
         }
-        System.out.println("Время зарядки составило "+minute+" минут");
+        System.out.println("Время зарядки составило " + minute + " минут");
     }
 }
